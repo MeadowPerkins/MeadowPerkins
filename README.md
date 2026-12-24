@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm MeadowPerkins
 
-<!--
-**MeadowPerkins/MeadowPerkins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer. Lifelong learner.
 
-Here are some ideas to get you started:
+> Hi there! Reading source code for fun. Mostly Perl. Never far from fermentation. Native German, conversational Bulgarian. 🐛 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Enjoys bug bounties
+- Usually outside when the weather cooperates
+
+### Curious about
+
+- clean code
+- distributed systems
+
+### Tech I use
+
+- `Python`
+- `Python & Flask`
+- `TypeScript`
+- `Haskell`
+- `Python & pandas`
+
+_Thanks for stopping by!_
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
